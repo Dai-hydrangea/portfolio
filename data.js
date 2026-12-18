@@ -8,7 +8,7 @@ window.DATA = [
     "name": "SoundCraft - 管楽器の練習帖",
     "id": 6761473626,
     "url": "https://apps.apple.com/jp/app/soundcraft-%E7%AE%A1%E6%A5%BD%E5%99%A8%E3%81%AE%E7%B7%B4%E7%BF%92%E5%B8%96/id6761473626",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/f7/62/f1f76286-0ccf-a86a-bc48-b58f254c190e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/a9/85/73a98518-445e-6218-07f1-b49314858cef/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "genreName": "Music",
     "price": "無料",
     "shots": [
@@ -41,18 +41,15 @@ window.DATA = [
     "name": "FingerLinga",
     "id": 6770044564,
     "url": "https://apps.apple.com/jp/app/fingerlinga/id6770044564",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/3a/3a/ed3a3a2f-ff59-0c46-09ba-a9c0af396d0d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/33/5e/4b335e61-16ef-cb9a-b566-af6f199fdd42/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "genreName": "Music",
     "price": "無料",
     "shots": [
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/96/a3/9c/96a39c26-b1fb-12db-5537-499f73eb6987/IMG_6502.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/e4/10/b4e410b2-43b9-1b7c-7e6e-ab298e75bc87/IMG_6503.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/f4/71/f9f47177-4ca9-10f5-b578-12741b72697f/IMG_6510.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/bb/7d/febb7d63-8434-4f5b-801e-e8383143af96/IMG_6506.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/fc/96/f9fc96ac-7499-8e0b-8378-afcc8a34b7be/IMG_6509.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/87/83/c1878386-c0b6-afcf-c5fd-09b1d1e716c6/IMG_6505.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/e7/63/bbe763f2-b8d7-4dcc-f46e-fba8ffb16d5e/IMG_6507.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/73/63/7b7363fd-6ecc-284d-bf9a-c2feac74b0e0/IMG_6508.png/600x0w.jpg"
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/66/12/3a6612d4-fc66-90ef-5c4d-dc3bc8413fe8/01_play_valves_ja.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/e7/be/c7e7be0d-ca51-79f5-b654-972222cd503c/02_practice_songs_ja.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/55/2f/ba552f88-30ca-fb3f-34cb-15f10d6eacbe/03_phrase_editor_ja.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/cc/cf/a5cccfba-79cc-826f-9cec-c30737e870c2/04_result_both_hands_ja.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/2f/c3/342fc3b5-c74b-9a2e-44bb-ca9ab63395b6/05_pro_plan_ja.png/600x0w.jpg"
     ],
     "story": "楽器を出せない場所でも、運指を練習できるツール。左手でも運指を回すと何故か右手の指もよく回るようになる。指が回らないと感じる人のサポートツール。"
    },
@@ -147,10 +144,10 @@ window.DATA = [
     "story": "庭先を冒険するようなゲームを作ってみた。ステータスや装備の能力をシンプルにし、お供と冒険するやさしい放置系RPG。"
    },
    {
-    "name": "QRダンジョン",
+    "name": "QRダンジョン - バーコード召喚の放置RPG",
     "id": 6782213686,
-    "url": "https://apps.apple.com/jp/app/qr%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3/id6782213686",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/e5/da/38e5daf2-c27e-ca49-db66-39df4fd7a50c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "url": "https://apps.apple.com/jp/app/qr%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3-%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E5%8F%AC%E5%96%9A%E3%81%AE%E6%94%BE%E7%BD%AErpg/id6782213686",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/e5/78/f1e578b9-441f-b998-812a-c83f507de2be/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "genreName": "Games",
     "price": "無料",
     "shots": [
@@ -288,7 +285,7 @@ window.DATA = [
     "name": "裏紙メモ",
     "id": 6823900768,
     "url": "https://apps.apple.com/jp/app/%E8%A3%8F%E7%B4%99%E3%83%A1%E3%83%A2/id6823900768",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/33/e0/f933e0ca-c081-1288-79d6-e66f722b7776/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/df/bb/5adfbb2a-5743-ab02-f8a7-ae86606bfdf9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "genreName": "Productivity",
     "price": "無料",
     "shots": [
@@ -301,10 +298,10 @@ window.DATA = [
     "story": "メモを書き始める前に忘れてしまうことがあるので、フォルダ分けとか無駄な作業は極力外したメモ帳。開いて書くだけのメモ。書いて、改行するだけでAIが勝手にカテゴリ分けしてくれる。"
    },
    {
-    "name": "SAPIENTIA",
+    "name": "SAPIENTIA - PDF横断検索と音声読み上げ",
     "id": 6761721069,
-    "url": "https://apps.apple.com/jp/app/sapientia/id6761721069",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/97/d3/f497d352-90f2-6804-39d9-890bcecdacaa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "url": "https://apps.apple.com/jp/app/sapientia-pdf%E6%A8%AA%E6%96%AD%E6%A4%9C%E7%B4%A2%E3%81%A8%E9%9F%B3%E5%A3%B0%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92/id6761721069",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/95/67/ad95673c-1141-8b21-1e2d-c09c5dc75b09/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "genreName": "Reference",
     "price": "無料",
     "shots": [
@@ -342,18 +339,33 @@ window.DATA = [
     "name": "単語読み上げ君",
     "id": 6800747512,
     "url": "https://apps.apple.com/jp/app/%E5%8D%98%E8%AA%9E%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E5%90%9B/id6800747512",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/a7/4d/7ba74de1-c24d-0190-659f-0a3bb598f627/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/f9/c3/7cf9c3bf-c842-d4ad-46b9-500b12a6718a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "genreName": "Education",
     "price": "無料",
     "shots": [
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/ae/85/b3ae8523-56b5-0824-7d43-6ccd5440f454/01_iphone65_IMG_7248.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/bf/df/97bfdf1c-3b9c-04ef-2035-fe896726194e/02_iphone65_IMG_7249.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/1f/4d/e61f4d4d-7baf-3d41-7033-a1b1ae3a909d/04_iphone65_IMG_7251.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/b6/d2/e1b6d20c-7955-3a5f-d01a-e47de2d01562/03_iphone65_IMG_7250.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/6c/20/3a6c20b6-b4a0-4a98-b278-893807b09de8/05_iphone65_IMG_7252.png/600x0w.jpg",
-     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/fb/ac/4ffbac30-7e4d-0379-29d2-900127824e8e/06_iphone65_IMG_7253.png/600x0w.jpg"
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/19/a5/f719a5b5-798a-229b-b037-41a60277594a/01_JP_iPhone63_reader.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/f0/48/cdf0483d-0707-619f-68fe-097adefa7718/02_JP_iPhone63_quiz.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/50/ac/6450acba-e491-384d-c17b-51af0a1a3132/03_JP_iPhone63_pron.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/92/ea/e692eaad-d7be-f82c-f25a-84cf763a4d4b/04_JP_iPhone63_wordbook.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/07/ca/3607ca97-5ed7-402a-6350-06928417a278/05_JP_iPhone63_library.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/9a/86/b69a86cf-f3f6-c5fd-8f6c-aba7ff4ca7a1/06_JP_iPhone63_report.png/600x0w.jpg"
     ],
     "story": "子どもが教科書の英単語でつまずくたび、横について発音してあげたいけど、いつもはできないので作った。プリントを撮ってタップするだけで発音と子ども向けの意味が返るようにしてみた。プリントが参考書になるツール。"
+   },
+   {
+    "name": "けしぷり - 書き込み消して、何度も解ける",
+    "id": 6843640633,
+    "url": "https://apps.apple.com/jp/app/%E3%81%91%E3%81%97%E3%81%B7%E3%82%8A-%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E6%B6%88%E3%81%97%E3%81%A6-%E4%BD%95%E5%BA%A6%E3%82%82%E8%A7%A3%E3%81%91%E3%82%8B/id6843640633",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/e7/bc/48e7bcfb-3070-2fd4-e29b-25d308b244f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "genreName": "Education",
+    "price": "無料",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/c1/bc/4bc1bc2c-7004-e052-4d8a-a2c589c065df/01_tap_reveal_ja.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/92/dd/4a92dd52-f062-5e98-6145-eb05b405a9fa/02_bw_clean_ja.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/72/df/e172df8a-513e-ee66-ba1c-d8d4fc0e463f/03_print_ja.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/7c/d6/fc7cd66e-0aaa-c003-8381-c84e50f272fa/04_bookshelf_ja.png/600x0w.jpg"
+    ],
+    "story": "プリントに答えを書き込むと、もう一度解けなくなるのがもったいなかった。撮って書き込みだけ消せば、何度でも解き直せる穴埋めドリルになるツールを作った。白黒で印刷すれば自分だけの問題集。タップすれば、消したはずの自分の字がまた戻ってくる。"
    }
   ]
  },
@@ -380,10 +392,10 @@ window.DATA = [
     "story": "あの可愛い瞬間、もっと撮っておけばよかった。自分や友人のそんな後悔から作った。お世話に追われてペットを撮れない人のために、猫をいい感じにフレームへ収める手伝いをする。"
    },
    {
-    "name": "Rera",
+    "name": "Rera : 本との対話を残す読書手帖",
     "id": 6775810849,
-    "url": "https://apps.apple.com/jp/app/rera/id6775810849",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/2b/ab/902bab92-7fc9-7cc5-7429-e3666d078814/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "url": "https://apps.apple.com/jp/app/rera-%E6%9C%AC%E3%81%A8%E3%81%AE%E5%AF%BE%E8%A9%B1%E3%82%92%E6%AE%8B%E3%81%99%E8%AA%AD%E6%9B%B8%E6%89%8B%E5%B8%96/id6775810849",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/62/b1/a662b149-3fae-0ae1-c1c9-1d80da7ec35f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "genreName": "Book",
     "price": "無料",
     "shots": [
@@ -444,6 +456,38 @@ window.DATA = [
      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/81/d0/ad81d033-5865-e3b7-e8c8-3ba4a5addc4b/IMG_6150.png/600x0w.jpg"
     ],
     "story": "宇宙から小さな惑星を眺めるようなアプリを作ってみた。球面の上で6系統の生命が食物連鎖で暮らしてる。赤に寄るほど強く、青に寄るほど数が多くて大人しい。ただ流転を眺める。"
+   },
+   {
+    "name": "ぶらり：お散歩ルートと記憶地図",
+    "id": 6843306687,
+    "url": "https://apps.apple.com/jp/app/%E3%81%B6%E3%82%89%E3%82%8A-%E3%81%8A%E6%95%A3%E6%AD%A9%E3%83%AB%E3%83%BC%E3%83%88%E3%81%A8%E8%A8%98%E6%86%B6%E5%9C%B0%E5%9B%B3/id6843306687",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/1e/09/6d1e0954-9781-b6a5-3afa-6d65ef231b7e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "genreName": "Navigation",
+    "price": "無料",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/3f/bc/0a3fbc42-e57a-bebe-97b7-8f6adaecdc6b/02_route_idea_ja.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/ad/0d/bcad0d76-f5f6-c569-93af-2734f36d8d8a/01_walk_detail_ja.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/1b/bd/3c1bbd4f-2505-97e4-d453-2b959ae5b524/03_share_card_ja.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/2e/04/172e0496-e2bf-d9e5-2967-482537073452/04_home_ja.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/74/a0/cb/74a0cb4f-f2b4-d275-ab99-342d80d35e60/05_pro_ja.png/600x0w.jpg"
+    ],
+    "story": "目的地まで最短で、ではなくて、ちょっと寄り道して季節を感じる散歩がしたかった。進みたい方角を選ぶと、その先の寄り道スポットを提案してくれる。歩いた道と、途中で撮った写真が、自分だけの記憶の地図になっていく散歩の相棒。"
+   },
+   {
+    "name": "フォトねんりん",
+    "id": 6826844989,
+    "url": "https://apps.apple.com/jp/app/%E3%83%95%E3%82%A9%E3%83%88%E3%81%AD%E3%82%93%E3%82%8A%E3%82%93/id6826844989",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/11/b2/e011b205-9bee-7b13-6d38-f678da43f229/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "genreName": "Photo & Video",
+    "price": "無料",
+    "shots": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/11/16/c1111603-ff9c-6aa7-5df9-974e01c2de04/JP_iPhone63_01_spiral.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/09/bb/b209bb00-0cb3-7bfc-dece-ed6568ab3f9c/JP_iPhone63_02_polaroid.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/3d/21/663d21b8-fc8c-ec29-f1d0-cb5853195f67/JP_iPhone63_03_calendar.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/d5/03/a5d5038a-f97c-0446-5e13-28ed19f8527e/JP_iPhone63_04_settings.png/600x0w.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/52/2e/43522e63-9e78-5b8b-d43c-470b500572a8/JP_iPhone63_05_timeline.png/600x0w.jpg"
+    ],
+    "story": "写真を撮った順に積み上げるんじゃなくて、木の年輪みたいに時間で眺めたかった。同じ月日は何年前でも同じ角度に並ぶから、らせんを辿ると毎年のその日が重なって見える。保管するためじゃなく、ただ眺めるための写真ビューア。"
    }
   ]
  }
